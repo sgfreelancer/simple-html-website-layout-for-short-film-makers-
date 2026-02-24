@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Short Film Maker Portfolio</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: #fff;
+}
+
+header {
+    background: #000;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    color: #e50914;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: #fff;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #e50914;
+}
+
+.hero {
+    background: url('https://via.placeholder.com/1600x500') center/cover no-repeat;
+    padding: 120px 20px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 40px;
+}
+
+.section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.films {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.film-card {
+    background: #1c1c1c;
+    width: 300px;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.film-card img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.services {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.service-box {
+    background: #1c1c1c;
+    padding: 20px;
+    width: 250px;
+    border-radius: 8px;
+}
+
+.contact input, .contact textarea {
+    width: 300px;
+    padding: 10px;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+.contact button {
+    padding: 10px 20px;
+    border: none;
+    background: #e50914;
+    color: white;
+    cursor: pointer;
+}
+
+footer {
+    background: #000;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>VisionFrame Studios</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Films</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Creating Powerful Short Stories Through Film</h2>
+    <p>Short Films | Cinematic Videos | Creative Direction</p>
+</section>
+
+<section class="section">
+    <h2>Featured Short Films</h2>
+    <div class="films">
+        <div class="film-card">
+            <img src="https://via.placeholder.com/300x200">
+            <h3>The Silent Night</h3>
+            <p>Drama | 12 min</p>
+        </div>
+
+        <div class="film-card">
+            <img src="https://via.placeholder.com/300x200">
+            <h3>Lost Memories</h3>
+            <p>Thriller | 15 min</p>
+        </div>
+
+        <div class="film-card">
+            <img src="https://via.placeholder.com/300x200">
+            <h3>Last Message</h3>
+            <p>Emotional | 10 min</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>About the Filmmaker</h2>
+    <p>
+        Passionate short filmmaker specializing in storytelling, cinematography,
+        and creative direction. Bringing emotions to life through powerful visuals.
+    </p>
+</section>
+
+<section class="section">
+    <h2>Services</h2>
+    <div class="services">
+        <div class="service-box">
+            <h3>Short Film Production</h3>
+            <p>End-to-end short film creation.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>Video Editing</h3>
+            <p>Professional cinematic editing.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>Cinematography</h3>
+            <p>Creative and professional shooting.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section contact">
+    <h2>Contact</h2>
+    <input type="text" placeholder="Your Name"><br>
+    <input type="email" placeholder="Your Email"><br>
+    <textarea placeholder="Your Message"></textarea><br>
+    <button>Send Message</button>
+</section>
+
+<footer>
+    <p>© 2026 VisionFrame Studios | Short Film Maker Portfolio</p>
+</footer>
+
+</body>
+</html>
